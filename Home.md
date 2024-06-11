@@ -1,4 +1,4 @@
-# Welcome to the Artecrowd Wiki
+# Welcome to the Artecrowd Wiki!
 
 ![image](https://github.com/Artecrowd/Overview/assets/127479677/60f8c67f-0c1f-4579-9f88-810a6058c88c)
 

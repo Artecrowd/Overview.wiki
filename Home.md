@@ -11,7 +11,7 @@ Artecrowd is a service that detects and provides real-time crowd levels in the s
 - [Architecture & Database](Architecture-Database)
 - [Use Examples](Use-Examples)
 - [Setup Instructions](Setup-Instructions)
-- [Custom Object Detection](Custom-Object-Detection)
+- [Object Detection](Object-Detection)
 - [Contributing](Contributing)
 - [FAQ](FAQ)
 - [Contact](Contact)
